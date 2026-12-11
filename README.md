@@ -57,11 +57,9 @@ python -m pytest -k problem_01
 | `problem_04.py`       | 병합 정렬                       | **재귀**와 분할 정복 -- `merge` 먼저, 그다음 `merge_sort`        |
 | `problem_05.py`       | 퀵 정렬                         | pivot으로 나누는 `partition`, 구간 `lo..hi` 다루기               |
 | `problem_06.py`       | 성적표 정렬                     | `sorted(key=...)`, `reverse`, 튜플 key, **안정 정렬 두 번 쓰기** |
-| `problem_extra_01.py` | [숙제] 역순 쌍 세기             | 병합 정렬을 고쳐 O(n log n) 으로 세기 (10만 개)                  |
-| `problem_extra_02.py` | [도전] 세 값의 중앙값 pivot     | 정렬된 입력에서도 느려지지 않는 퀵 정렬 (10만 개)                |
 
 ## 다 못 풀어도 괜찮습니다
 
 수업에서는 **1 -> 2 -> 3 -> 4 -> 5 -> 6** 순서로 갑니다. 4와 5는 두 단계로 나뉘어 있고 테스트도 같은 순서입니다.
-문제는 수업 시간보다 많이 준비되어 있으니, 끝까지 못 가도 뒤처진 것이 아닙니다. 나머지(extra 1, extra 2)는 숙제입니다.
-숙제는 `python -m pytest -k problem_extra_01` 처럼 테스트합니다.
+문제는 수업 시간보다 많이 준비되어 있으니, 끝까지 못 가도 뒤처진 것이 아닙니다.
+숙제는 따로 `ent_he10`(쉬운 세트)과 `ent_hh10`(어려운 세트)에 있습니다.
